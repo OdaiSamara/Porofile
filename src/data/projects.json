@@ -1,0 +1,255 @@
+[
+  {
+    "slug": "initiative-system",
+    "cat": "react",
+    "featured": true,
+    "w": 1200,
+    "h": 468,
+    "title": {
+      "en": "Initiative Documentation and Approval Management System",
+      "ar": "نظام توثيق المبادرات وإدارتها واعتمادها"
+    },
+    "text": {
+      "en": "Built the front end of an initiative documentation and approval system for Ain Al-Zaman Foundation in collaboration with a back-end engineer, including submissions, manager approvals and invoice review.",
+      "ar": "طوّرت الواجهة الأمامية لنظام توثيق المبادرات واعتمادها في مؤسسة عين الزمان بالتعاون مع مهندس الواجهة الخلفية. يتيح لأصحاب المبادرات تقديمها وتحديد الموارد المطلوبة، ويمكّن المديرين من اعتماد الطلبات أو رفضها، كما يدعم رفع الفواتير ومراجعتها بعد الاعتماد."
+    },
+    "stack": [
+      "React.js",
+      "Vite",
+      "Material UI",
+      "Tailwind CSS",
+      "Vitest",
+      "React Testing Library",
+      "Kiro",
+      "OpenCode"
+    ],
+    "live": "https://systemmangment.vercel.app/login",
+    "github": "https://github.com/OdaiSamara/system_mangment",
+    "login": true,
+    "demo": { "email": "requester@example.com", "password": "password" }
+  },
+  {
+    "slug": "nexora",
+    "cat": "react",
+    "featured": true,
+    "w": 1200,
+    "h": 576,
+    "title": { "en": "Nexora e-learning platform", "ar": "Nexora | منصة تعليم إلكتروني" },
+    "text": {
+      "en": "Front-end-only course platform with search, filters, sorting, saved courses and demo enrolment.",
+      "ar": "واجهة أمامية لمنصة دورات في البرمجة والتصميم والتسويق، تتيح البحث والتصفية والفرز وحفظ الدورات، مع صفحات تفصيلية ونموذج تسجيل تجريبي."
+    },
+    "stack": ["React", "React Router", "Tailwind CSS", "Vite"],
+    "live": "https://nexora-blue-rho-97.vercel.app/",
+    "github": "https://github.com/OdaiSamara/Nexora",
+    "login": false
+  },
+  {
+    "slug": "al-hallaj-sweets",
+    "cat": "react",
+    "featured": true,
+    "w": 1200,
+    "h": 577,
+    "title": { "en": "Al-Hallaj Sweets", "ar": "حلويات الحلاج | متجر عرض ثنائي اللغة" },
+    "text": {
+      "en": "Bilingual sweets showcase with live search, category filters, product details and a gallery.",
+      "ar": "واجهة متجاوبة بالعربية والإنجليزية لعرض منتجات الحلويات، مع بحث فوري وتصفية حسب الفئة وتفاصيل للمنتجات ومعرض صور."
+    },
+    "stack": ["React", "Tailwind CSS", "Vite"],
+    "live": "https://al-hallaj-sweets.vercel.app/",
+    "github": "https://github.com/OdaiSamara/Al-Hallaj-Sweets",
+    "login": false
+  },
+  {
+    "slug": "rawasi",
+    "cat": "react",
+    "featured": false,
+    "w": 1200,
+    "h": 564,
+    "title": { "en": "Rawasi real estate", "ar": "رواسي | موقع عقاري" },
+    "text": {
+      "en": "Arabic landing page for a real-estate company, with properties, services and reduced-motion-aware animation.",
+      "ar": "صفحة هبوط عربية لشركة عقارية تعرض العقارات والخدمات والموقع ووسائل التواصل، مع حركات دخول سلسة تراعي تفضيل تقليل الحركة."
+    },
+    "stack": ["React", "Tailwind CSS", "Framer Motion"],
+    "live": "https://rawasi-lilac.vercel.app/",
+    "github": "https://github.com/OdaiSamara/rawasi",
+    "login": false
+  },
+  {
+    "slug": "ocean",
+    "cat": "react",
+    "featured": false,
+    "w": 1200,
+    "h": 573,
+    "title": { "en": "Ocean SaaS landing page", "ar": "Ocean | صفحة هبوط لمنتج SaaS" },
+    "text": {
+      "en": "Product page with features, pricing and testimonials built from reusable components.",
+      "ar": "صفحة تعريفية حديثة تعرض مزايا المنتج وخطط الأسعار وآراء العملاء، بمكونات قابلة لإعادة الاستخدام."
+    },
+    "stack": ["Next.js", "TypeScript", "Tailwind CSS"],
+    "live": "https://od-ocean.vercel.app/",
+    "github": "https://github.com/OdaiSamara/od-Ocean",
+    "login": false
+  },
+  {
+    "slug": "dashboard",
+    "cat": "react",
+    "featured": false,
+    "w": 1200,
+    "h": 578,
+    "title": { "en": "Admin dashboard", "ar": "لوحة تحكم إدارية" },
+    "text": {
+      "en": "Responsive multi-section dashboard with charts, shown with sample data.",
+      "ar": "لوحة تحكم متجاوبة تضم مخططات بيانية ومقسّمة إلى عدة أقسام، ببيانات تجريبية."
+    },
+    "stack": ["React", "Vite", "Material UI"],
+    "live": "https://od-dashboards.vercel.app/",
+    "github": "https://github.com/OdaiSamara/od-Dashboards",
+    "login": false
+  },
+  {
+    "slug": "snapaholic",
+    "cat": "react",
+    "featured": false,
+    "w": 1200,
+    "h": 573,
+    "title": { "en": "Snapaholic Shop", "ar": "Snapaholic Shop" },
+    "text": {
+      "en": "Storefront interface for beauty and skincare products.",
+      "ar": "واجهة متجر لمنتجات التجميل والعناية بالبشرة."
+    },
+    "stack": ["React", "Vite", "Tailwind CSS"],
+    "live": "https://shop-eosin-seven.vercel.app/",
+    "github": "https://github.com/OdaiSamara/Snapaholic-_Shop",
+    "login": false
+  },
+  {
+    "slug": "zeus-mobile",
+    "cat": "web",
+    "featured": false,
+    "w": 1200,
+    "h": 574,
+    "title": { "en": "ZeusMobile electronics store", "ar": "ZeusMobile | متجر إلكترونيات" },
+    "text": {
+      "en": "Multi-page store with categories, cart and checkout page.",
+      "ar": "متجر متعدد الصفحات للهواتف والإلكترونيات والأجهزة المنزلية، يتضمن تصنيفات وسلة مشتريات وصفحة إتمام الطلب."
+    },
+    "stack": ["HTML", "Tailwind CSS", "JavaScript"],
+    "live": "https://odaisamara.github.io/od-ZeusMobile/",
+    "github": "https://github.com/OdaiSamara/od-ZeusMobile",
+    "login": false
+  },
+  {
+    "slug": "barbecue",
+    "cat": "web",
+    "featured": false,
+    "w": 1200,
+    "h": 570,
+    "title": { "en": "BarBecue restaurant", "ar": "BarBecue | موقع مطعم مشاوي" },
+    "text": {
+      "en": "Multi-page restaurant site with menu, services, chefs and booking screens.",
+      "ar": "موقع متعدد الصفحات يعرض قائمة الطعام والخدمات وفريق الطهاة وآراء الزبائن، مع واجهات للحجز والتواصل والتسجيل."
+    },
+    "stack": ["HTML", "CSS", "Bootstrap", "JavaScript"],
+    "live": "https://odaisamara.github.io/od-barbecue/",
+    "github": "https://github.com/OdaiSamara/od-barbecue",
+    "login": false
+  },
+  {
+    "slug": "product-crud",
+    "cat": "web",
+    "featured": false,
+    "w": 1200,
+    "h": 569,
+    "title": { "en": "Product management (CRUD)", "ar": "CRUD System | إدارة المنتجات" },
+    "text": {
+      "en": "Add, list, search, edit and delete products and prices.",
+      "ar": "تطبيق لإضافة المنتجات وأسعارها وعرضها والبحث فيها وتعديلها وحذفها."
+    },
+    "stack": ["HTML", "CSS", "Bootstrap", "JavaScript"],
+    "live": "https://odaisamara.github.io/od-curds/",
+    "github": "https://github.com/OdaiSamara/od-curds",
+    "login": false
+  },
+  {
+    "slug": "adventurer",
+    "cat": "web",
+    "featured": false,
+    "w": 1200,
+    "h": 584,
+    "title": { "en": "Adventurer", "ar": "Adventurer | موقع تجريبي" },
+    "text": {
+      "en": "Experimental multi-section site with team, skills, articles and events.",
+      "ar": "موقع متعدد الأقسام للتعريف بالفريق وعرض المهارات والمقالات والصور والأحداث، مع حركات وتأثيرات تمرير المؤشر."
+    },
+    "stack": ["HTML", "CSS"],
+    "live": null,
+    "github": "https://github.com/OdaiSamara/od-Adventurer",
+    "login": false
+  },
+  {
+    "slug": "travel",
+    "cat": "web",
+    "featured": false,
+    "w": 1200,
+    "h": 573,
+    "title": { "en": "Travel and adventures", "ar": "Travel | موقع رحلات ومغامرات" },
+    "text": {
+      "en": "Landing page for trip types, outdoor activities and package prices.",
+      "ar": "صفحة هبوط لخدمات السفر تعرض أنواع الرحلات والأنشطة الخارجية وأسعار الباقات والعروض."
+    },
+    "stack": ["HTML", "CSS"],
+    "live": "https://odaisamara.github.io/travel/",
+    "github": "https://github.com/OdaiSamara/travel",
+    "login": false
+  },
+  {
+    "slug": "italy",
+    "cat": "web",
+    "featured": false,
+    "w": 1200,
+    "h": 577,
+    "title": { "en": "Italy tourism", "ar": "Italy | موقع سياحي" },
+    "text": {
+      "en": "Page presenting Italian landmarks and experiences.",
+      "ar": "صفحة تعريفية تستعرض أبرز المعالم والتجارب السياحية في إيطاليا بأسلوب بصري جذاب."
+    },
+    "stack": ["HTML", "CSS", "Bootstrap"],
+    "live": "https://odaisamara.github.io/italy/",
+    "github": "https://github.com/OdaiSamara/italy",
+    "login": false
+  },
+  {
+    "slug": "xo-game",
+    "cat": "game",
+    "featured": false,
+    "w": 1200,
+    "h": 580,
+    "title": { "en": "XO game", "ar": "XO Game | لعبة إكس أو" },
+    "text": {
+      "en": "Tic-tac-toe in the browser with game logic and event handling.",
+      "ar": "لعبة تفاعلية تطبّق منطق اللعب والتعامل مع أحداث المستخدم في المتصفح."
+    },
+    "stack": ["JavaScript", "jQuery", "Bootstrap"],
+    "live": "https://odaisamara.github.io/od-xo-game/",
+    "github": "https://github.com/OdaiSamara/od-xo-game",
+    "login": false
+  },
+  {
+    "slug": "memory-game",
+    "cat": "game",
+    "featured": false,
+    "w": 1200,
+    "h": 569,
+    "title": { "en": "Memory game", "ar": "لعبة الذاكرة" },
+    "text": {
+      "en": "Card matching with shuffling, start screen, music and answer sounds.",
+      "ar": "لعبة مطابقة صور تتضمن خلطاً للبطاقات وشاشة بداية وموسيقى خلفية ومؤثرات للإجابات الصحيحة والخاطئة."
+    },
+    "stack": ["JavaScript", "jQuery", "Bootstrap"],
+    "live": "https://odaisamara.github.io/od-memorey-game/",
+    "github": "https://github.com/OdaiSamara/od-memorey-game",
+    "login": false
+  }
+]

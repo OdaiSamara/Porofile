@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <script>
+      try {
+        var s = JSON.parse(localStorage.getItem('portfolio'))
+        document.documentElement.dataset.theme = s
+          ? s.state.theme
+          : matchMedia('(prefers-color-scheme: light)').matches
+            ? 'light'
+            : 'dark'
+      } catch (e) {}
+    </script>
+    <title>Odai Samara | Front-End Developer</title>
+    <meta
+      name="description"
+      content="Odai Samara is a front-end developer and trainer from Sweida, Syria, specializing in React.js and responsive web interfaces."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Odai Samara | Front-End Developer" />
+    <meta
+      property="og:description"
+      content="React.js front-end development and training from Sweida, Syria."
+    />
+    <link rel="icon" type="image/png" href="/img/logo.png" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Tajawal:wght@400;500;600;700;800&display=swap"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Odai Samara",
+        "alternateName": "عدي سمارة",
+        "jobTitle": "Front-End Developer and Trainer",
+        "email": "mailto:odesamara99@gmail.com",
+        "sameAs": ["https://github.com/OdaiSamara", "https://www.behance.net/odaisamara"],
+        "knowsAbout": [
+          "React.js",
+          "Redux",
+          "JavaScript",
+          "Tailwind CSS",
+          "Front-end training",
+          "API testing"
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
